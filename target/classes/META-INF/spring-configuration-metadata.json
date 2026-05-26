@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "name": "hmac",
+      "type": "com.example.hmac.config.HmacProperties",
+      "sourceType": "com.example.hmac.config.HmacProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "hmac.client-secret-map",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "description": "Precomputed map: clientId → secretKey (built at startup).",
+      "sourceType": "com.example.hmac.config.HmacProperties"
+    },
+    {
+      "name": "hmac.clients",
+      "type": "java.util.List<com.example.hmac.config.HmacProperties$ClientConfig>",
+      "description": "List of registered client credentials.",
+      "sourceType": "com.example.hmac.config.HmacProperties"
+    },
+    {
+      "name": "hmac.timestamp-tolerance-seconds",
+      "type": "java.lang.Long",
+      "description": "Max allowed clock skew between client and server (seconds).",
+      "sourceType": "com.example.hmac.config.HmacProperties"
+    }
+  ],
+  "hints": []
+}

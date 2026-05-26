@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hmac-example
+  jackson:
+    default-property-inclusion: non_null
+
+logging:
+  level:
+    com.example.hmac: DEBUG
+
+hmac:
+  # Maximum allowed difference between request timestamp and server time (seconds)
+  timestamp-tolerance-seconds: 300   # 5 minutes
+
+  # Registered clients and their secret keys
+  # In production: load from Vault / KMS / encrypted config
+  clients:
+    - client-id: client-001
+      secret-key: my-super-secret-key-001
+    - client-id: client-002
+      secret-key: my-super-secret-key-002
